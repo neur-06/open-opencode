@@ -1,0 +1,1 @@
+start "OC" powershell -NoExit -ExecutionPolicy Bypass -Command opencode
